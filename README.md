@@ -155,6 +155,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0509-fibonacci-number) |
+| [1201-ugly-number-iii](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/1201-ugly-number-iii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/1401-circle-and-rectangle-overlapping) |
 | [2396-strictly-palindromic-number](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/2396-strictly-palindromic-number) |
 | [2409-count-days-spent-together](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/2409-count-days-spent-together) |
@@ -179,6 +180,7 @@
 | [0162-find-peak-element](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0349-intersection-of-two-arrays) |
+| [1201-ugly-number-iii](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/1201-ugly-number-iii) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Newton's Method
 |  |
@@ -365,6 +367,7 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Design
 |  |
@@ -387,4 +390,24 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0100-same-tree) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
