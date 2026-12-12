@@ -330,6 +330,7 @@
 | [0100-same-tree](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0112-path-sum) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
 |  |
@@ -338,6 +339,7 @@
 | [0100-same-tree](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0112-path-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
@@ -347,6 +349,7 @@
 | [0100-same-tree](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0112-path-sum) |
 ## Geometry
 |  |
 | ------- |
@@ -404,6 +407,7 @@
 | ------- |
 | [0100-same-tree](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0101-symmetric-tree) |
+| [0112-path-sum](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0112-path-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/1202-smallest-string-with-swaps) |
 ## Combinatorics
 |  |
