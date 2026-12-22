@@ -69,6 +69,7 @@
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3483-unique-3-digit-even-numbers](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3483-unique-3-digit-even-numbers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3731-find-missing-elements) |
 ## String
@@ -100,6 +101,7 @@
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3498-reverse-degree-of-a-string](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Trie
@@ -123,6 +125,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/1202-smallest-string-with-swaps) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3731-find-missing-elements) |
 ## Two Pointers
 |  |
@@ -273,6 +276,7 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0387-first-unique-character-in-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -362,6 +366,7 @@
 | ------- |
 | [0561-array-partition](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0561-array-partition) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/2333-minimum-sum-of-squared-difference) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Counting Sort
 |  |
