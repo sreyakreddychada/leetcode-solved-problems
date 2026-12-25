@@ -170,6 +170,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/1201-ugly-number-iii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/1401-circle-and-rectangle-overlapping) |
 | [2396-strictly-palindromic-number](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/2396-strictly-palindromic-number) |
@@ -212,6 +213,7 @@
 | [0231-power-of-two](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0342-power-of-four) |
+| [0672-bulb-switcher-ii](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0672-bulb-switcher-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Simulation
@@ -349,6 +351,7 @@
 | [0101-symmetric-tree](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0112-path-sum) |
+| [0672-bulb-switcher-ii](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
@@ -418,6 +421,7 @@
 | [0100-same-tree](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0112-path-sum) |
+| [0672-bulb-switcher-ii](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/1202-smallest-string-with-swaps) |
 ## Combinatorics
 |  |
