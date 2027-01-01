@@ -202,6 +202,7 @@
 | [0069-sqrtx](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0349-intersection-of-two-arrays) |
 | [1201-ugly-number-iii](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/1201-ugly-number-iii) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -461,4 +462,8 @@
 |  |
 | ------- |
 | [0183-customers-who-never-order](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0183-customers-who-never-order) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sreyakreddychada/leetcode-solved-problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
